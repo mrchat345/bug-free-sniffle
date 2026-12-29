@@ -1,0 +1,68 @@
+name: hermes-sandbox
+services:
+  hermes:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: hermes-sandbox:local
+    environment:
+      HERMES_UID: "10000"
+      HERMES_GID: "10000"
+      HERMES_HOME: /opt/data
+      OMH_HOME: /opt/data/.omh
+    volumes:
+      - hermes-data:/opt/data
+    working_dir: /opt/data
+    stdin_open: true
+    tty: true
+    command: ["sleep", "infinity"]
+
+  omniroute:
+    # Pin the source because the upstream latest release endpoint currently
+    # points at a data export rather than an application release.
+    build:
+      context: https://github.com/ahmadkl/OmniRoute.git#3c3c450f995387cbbc77bd7561e5d46ea4de9212
+      target: runner-base
+    image: hermes-sandbox-omniroute:local
+    environment:
+      DATA_DIR: /app/data
+      REDIS_URL: redis://redis:6379
+      API_HOST: 0.0.0.0
+      API_PORT: "20129"
+      DASHBOARD_PORT: "20128"
+      PORT: "20128"
+      REQUIRE_API_KEY: "true"
+      JWT_SECRET: ${SANDBOX_JWT_SECRET:?Run python sandbox/init_env.py first}
+      API_KEY_SECRET: ${SANDBOX_API_KEY_SECRET:?Run python sandbox/init_env.py first}
+      INITIAL_PASSWORD: ${SANDBOX_INITIAL_PASSWORD:?Run python sandbox/init_env.py first}
+      OMNIROUTE_INSTANCE_ID: hermes-sandbox
+    volumes:
+      - omniroute-data:/app/data
+    ports:
+      - "127.0.0.1:${SANDBOX_DASHBOARD_PORT:-21128}:20128"
+      - "127.0.0.1:${SANDBOX_API_PORT:-21129}:20129"
+    depends_on:
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "healthcheck.mjs"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+    stop_grace_period: 40s
+
+  redis:
+    image: redis:8.6.5-alpine
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  hermes-data:
+  omniroute-data:
+  redis-data:

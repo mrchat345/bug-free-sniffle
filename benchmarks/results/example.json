@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "synthetic": true,
+  "environment": {
+    "os": "example OS",
+    "hardware": "example hardware",
+    "components": null,
+    "route": "example route"
+  },
+  "tasks": [
+    {
+      "id": 1,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 2,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 3,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 4,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 5,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 6,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 7,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 8,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 9,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 10,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 11,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 12,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 13,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 14,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 15,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 16,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 17,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 18,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 19,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    },
+    {
+      "id": 20,
+      "status": "not_run",
+      "human_seconds": null,
+      "machine_seconds": null
+    }
+  ]
+}

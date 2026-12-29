@@ -1,5 +1,8 @@
 # Hermes + Oh My Hermes + OmniRoute: ChatGPT Productivity Roadmap
 
+> **Documentation / Wiki** — [Accueil du wiki](docs/wiki/Home.md) · [Démarrer en français](docs/getting-started.fr.md) · [Get started in English](docs/getting-started.en.md) · [Contribuer](CONTRIBUTING.md)
+
+
 ## Objective
 
 **Exigence explicite du propriétaire : livrer à la fois le framework Oh My Hermes (OMH) et son application graphique dédiée Omher. Les deux sont obligatoires.** Installer le plugin OMH dans Hermes Desktop standard, ouvrir la Webapp Hermes ou fournir une interface prototype ne remplace pas l’intégration d’Omher. Voir le [périmètre attendu et les critères de validation](docs/required-deliverables.md) et le [suivi #65](https://github.com/mrchat345/bug-free-sniffle/issues/65).

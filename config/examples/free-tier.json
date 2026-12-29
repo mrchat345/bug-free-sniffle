@@ -1,0 +1,8 @@
+{
+  "profile": "free-tier",
+  "route_kind": "remote-authorized",
+  "model_id": null,
+  "gateway_url": null,
+  "credential_source": "environment-or-secret-store",
+  "notes": "Planning template only. Set the actual route in the upstream configuration."
+}

@@ -35,4 +35,4 @@ Deux services principaux, Hermes avec OMH et OmniRoute, reliés par un réseau C
 - Une panne d’OmniRoute produit une erreur lisible et respecte les budgets de reprise.
 - Les tests Windows et Linux sont documentés séparément, avec les limites observées.
 
-Aucun déploiement n’a été exécuté par ce plan. Les fichiers Compose et l’image dérivée restent à créer et tester.
+Une première image dérivée, un Compose isolé, un générateur de secrets et des tests CI sont disponibles dans [sandbox/](../sandbox/README.md). Les versions et les commandes doivent encore être validées en conditions réelles, ainsi que les profils de fournisseurs nécessaires. Le plan ci-dessus reste le suivi de ces validations.

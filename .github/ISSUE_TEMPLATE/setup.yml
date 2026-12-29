@@ -1,0 +1,17 @@
+name: Installation / Setup
+description: Obtenir de l’aide pour une installation
+title: "[Setup] "
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Système et versions / OS and versions
+    validations:
+      required: true
+  - type: textarea
+    id: step
+    attributes:
+      label: Étape bloquante / Blocked step
+      description: Ajoutez la commande et le message expurgé sans clé API.
+    validations:
+      required: true

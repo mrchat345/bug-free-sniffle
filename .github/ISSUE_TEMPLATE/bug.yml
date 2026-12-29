@@ -1,0 +1,29 @@
+name: Bug / problème
+description: Signaler un problème reproductible
+title: "[Bug] "
+body:
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions et système / Versions and OS
+      description: Indiquez les versions sans identifiants ni chemins privés.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes de reproduction / Steps
+      description: Utilisez des données synthétiques.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Résultat attendu et obtenu / Expected and actual result
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostic expurgé facultatif / Optional redacted diagnostic
+      description: Vérifiez le contenu avant de le publier. Ne partagez aucun secret.

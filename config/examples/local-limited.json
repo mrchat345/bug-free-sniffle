@@ -1,0 +1,8 @@
+{
+  "profile": "local-limited",
+  "route_kind": "local",
+  "model_id": null,
+  "gateway_url": null,
+  "credential_source": "environment-or-secret-store",
+  "notes": "Planning template only. Verify available RAM, context and tool calling."
+}

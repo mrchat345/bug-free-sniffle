@@ -1,0 +1,22 @@
+# Hermes and OMH only. OmniRoute runs separately on the host.
+name: hermes-sandbox
+services:
+  hermes:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: hermes-sandbox:local
+    pull_policy: never
+    environment:
+      HERMES_UID: "10000"
+      HERMES_GID: "10000"
+      HERMES_HOME: /opt/data
+      OMH_HOME: /opt/data/.omh
+    volumes:
+      - hermes-data:/opt/data
+    working_dir: /opt/data
+    stdin_open: true
+    tty: true
+    command: ["sleep", "infinity"]
+volumes:
+  hermes-data:

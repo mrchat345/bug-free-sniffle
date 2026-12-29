@@ -1,0 +1,17 @@
+name: Amélioration / Improvement
+description: Proposer une amélioration vérifiable
+title: "[Improvement] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problème et scénario / Problem and scenario
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: Plan et critère de réussite / Plan and acceptance
+      description: Mentionnez les capacités amont déjà examinées.
+    validations:
+      required: true
